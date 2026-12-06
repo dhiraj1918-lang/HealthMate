@@ -19,7 +19,8 @@ const items=[
 function checkForUpdates(){if(window.HealthMate&&window.HealthMate.checkForUpdates){window.HealthMate.checkForUpdates()}else{window.open('https://github.com/dhiraj1918-lang/HealthMate/releases/latest','_blank')}}
 let hi=false;function t(en,h){return hi?h:en}
 function norm(v){return (v||'').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[.,!?;:]/g,' ').replace(/\s+/g,' ').trim()}
-function searchChanged(){document.getElementById('detail').className='detail';document.getElementById('home').style.display='block';render()}\nfunction render(){
+function searchChanged(){document.getElementById('detail').className='detail';document.getElementById('home').style.display='block';render()}
+function render(){
  const q=norm(document.getElementById('q').value);
  const a=items.filter(x=>{
   const hay=norm([x.en,x.hi,x.keywords].join(' '));
